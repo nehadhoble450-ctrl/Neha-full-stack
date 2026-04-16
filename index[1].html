@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📝 Notes App</h1>
+
+<div class="container">
+
+  <h2>Signup</h2>
+  <input id="signupEmail" placeholder="Email">
+  <input id="signupPassword" type="password" placeholder="Password">
+  <button onclick="signup()">Signup</button>
+
+  <h2>Login</h2>
+  <input id="loginEmail" placeholder="Email">
+  <input id="loginPassword" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+
+  <hr>
+
+  <h2>Add Note</h2>
+  <input id="noteInput" placeholder="Write a note">
+  <button onclick="addNote()">Add</button>
+
+  <div id="notes"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
